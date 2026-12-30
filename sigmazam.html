@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="az" data-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e0e">
+  <meta name="description" content="İmadəddin Nəsiminin Sığmazam qəzəli.">
+  <title>Sığmazam · İmadəddin Nəsimi</title>
+  <script>
+    if (new URLSearchParams(window.location.search).get('lang') === 'ja') {
+      document.documentElement.dataset.language = 'ja';
+    }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #100e0e;
+      --ink: #f5ece8;
+      --body: #c9b9b3;
+      --accent: #f0806d;
+      --line: #472927;
+      --lacquer: #0d0b0b;
+      --lacquer-line: #9b493c;
+      --serif: Georgia, "Times New Roman", "Noto Serif CJK JP", "Yu Mincho", serif;
+      --sans: system-ui, -apple-system, "Noto Sans CJK JP", "Yu Gothic", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html[data-language="en"] .ja, html[data-language="ja"] .en { display: none; }
+
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 50% 0%, #25110f, transparent 66%)
+        center top / 100% 34rem no-repeat, var(--background);
+      color: var(--ink);
+      font: 1rem/1.6 var(--sans);
+    }
+
+    a { color: var(--accent); text-underline-offset: 0.22em; }
+    a:hover { color: var(--ink); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+
+    .masthead {
+      border-bottom: 2px solid var(--lacquer-line);
+      background: var(--lacquer);
+    }
+
+    .masthead-inner {
+      display: flex;
+      align-items: center;
+      min-height: 4.8rem;
+      width: min(71rem, calc(100% - 3rem));
+      margin-inline: auto;
+    }
+
+    .home-link {
+      color: var(--ink);
+      font: 400 1.18rem/1.3 var(--serif);
+      text-decoration: none;
+    }
+
+    .home-link:hover { color: var(--accent); }
+
+    .poem {
+      width: min(43rem, calc(100% - 3rem));
+      margin-inline: auto;
+      padding-block: clamp(3.25rem, 8vw, 6.5rem) 3.5rem;
+    }
+
+    .poem-heading { margin-bottom: clamp(2.25rem, 6vw, 3.75rem); }
+
+    .poem-heading h1 {
+      margin: 0;
+      font: 400 clamp(3.2rem, 9vw, 6rem)/0.98 var(--serif);
+      letter-spacing: -0.05em;
+    }
+
+    .author {
+      color: var(--accent);
+      margin: 0.8rem 0 0;
+      font: 400 clamp(1.1rem, 2.4vw, 1.35rem)/1.4 var(--serif);
+    }
+
+    .poem-heading::after {
+      content: "";
+      display: block;
+      margin-top: 1.6rem;
+      width: 3rem;
+      height: 1px;
+      background: var(--lacquer-line);
+    }
+
+    .verses {
+      font: 400 clamp(1.05rem, 2.8vw, 1.43rem)/1.72 var(--serif);
+    }
+
+    .couplet { margin: 0; }
+    .couplet + .couplet { margin-top: clamp(1.15rem, 3vw, 1.75rem); }
+    .couplet span { display: block; }
+
+    .source {
+      margin-top: 3.2rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--line);
+      color: var(--body);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 34rem) {
+      .masthead-inner, .poem { width: calc(100% - 2rem); }
+      .masthead-inner { min-height: 3.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="home-link en" href="./index.html" lang="en">Ryosuke Sakamoto</a>
+      <a class="home-link ja" href="./index.html?lang=ja" lang="ja">坂本 龍亮</a>
+    </div>
+  </header>
+
+  <main class="poem">
+    <article aria-labelledby="poem-title">
+      <header class="poem-heading">
+        <h1 id="poem-title">Sığmazam</h1>
+        <p class="author">İmadəddin Nəsimi</p>
+      </header>
+
+      <div class="verses">
+        <p class="couplet">
+          <span>Məndə sığar iki cahan, mən bu cahanə sığmazam,</span>
+          <span>Gövhəri-laməkan mənəm, kövnü məkanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Ərşlə fər şu kafü nun məndə bulundu cümlə çün,</span>
+          <span>Kəs sözünü və əbsəm ol, şərhü bəyanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Kövnü məkandır ayətim, zati dürür bidayətim,</span>
+          <span>Sən bu nişanla bil məni, bil ki, nişanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Kimsə gümanü-zənn ilə olmadı həqq ilə biliş,</span>
+          <span>Həqqi bilən bilir ki mən, zənnü gümanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Surətə baxu mə'nini surət içində tanı kim,</span>
+          <span>Cism ilə can mənəm, vəli cism ilə canə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Həm sədəfəm, həm inciyəm, həşru sirat əsinciyəm,</span>
+          <span>Bunca qumaşu rəxt ilə mən bu dükanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Gənci-nihan mənəm mən uş, eyni-əyan mənəm, mən uş,</span>
+          <span>Gövhəri-kan mənəm mən uş, bəhrəvu kanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Gərçi mühiti-əzəməm, adım Adəmdir, Adəməm,</span>
+          <span>Dar ilə künfəkan mənəm, mən bu məkanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Can ilə həm cahan mənəm, dəhr ilə həm zaman mənəm,</span>
+          <span>Gör bu lətifeyi ki mən, dəhru zəmanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Əncum ilə fələk mənəm, vəhy ilə həm mələk mənəm,</span>
+          <span>Çək dilini və əbsəm ol, mən bu lisanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Zərrə mənəm, günəş mənəm, çar ilə pəncu şeş mənəm,</span>
+          <span>Surəti gör bəyan ilə, çünki bəyanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Zat iləyəm sifat ilə, qədr iləyəm bərat ilə,</span>
+          <span>Gülşəkərəm nəbat ilə, bəstə dəhanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Nar mənəm, şəcər mənəm, ərşə çıxan həcər mənəm,</span>
+          <span>Gör bu odun zəbanəsin, mən bu zəbanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Şəms mənəm, qəmər mənəm, şəhd mənəm, şəkər mənəm,</span>
+          <span>Ruhi-rəvan bağışlaram, ruhi-rəvanə sığmazam.</span>
+        </p>
+        <p class="couplet">
+          <span>Gərçi bu gün Nəsimiyəm, haşimiyəm, qureyşiyəm,</span>
+          <span>Bundan uludur ayətim, ayətü şanə sığmazam.</span>
+        </p>
+      </div>
+
+      <footer class="source">
+        <a href="https://az.wikisource.org/w/index.php?oldid=78553&amp;title=M%C9%99nd%C9%99_s%C4%B1%C4%9Far_iki_cahan,_m%C9%99n_bu_cahan%C9%99_s%C4%B1%C4%9Fmazam">Vikimənbə iştirakçıları</a>
+        · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.az" rel="license">CC BY-SA 4.0</a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
